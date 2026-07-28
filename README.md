@@ -4,7 +4,7 @@ A responsive Password Strength Checker built with **HTML, CSS, and JavaScript** 
 
 ## 🚀 Live Demo
 
-👉 Add your deployed Vercel link here
+👉 https://password-strength-checker-chi-seven.vercel.app/
 
 ## ✨ Features
 
