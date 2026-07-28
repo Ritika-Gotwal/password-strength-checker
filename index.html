@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main class="main-container">
+        <div class="card-container">
+            <h1>Password Strength Checker</h1>
+            <label for="passwordInput">Enter Password:</label>
+            <input type="text" id="passwordInput" placeholder="e.g. Hello@123" required>
+            <p id="strength-text">Strength: Weak</p>
+            <ul class="requirement-list">
+                <li id="lengthRequirement">At least 8 characters</li>
+                <li id="uppercaseRequirement">Contains uppercase letter</li>
+                <li id="lowercaseRequirement">Contains lowercase letter</li>
+                <li id="numberRequirement">Contains a number</li>
+                <li id="specialRequirement">Contains special character</li>
+            </ul>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

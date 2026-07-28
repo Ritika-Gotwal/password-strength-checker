@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Mono", monospace;
+}
+
+body {
+    background-color: #B0413E;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 550px;
+}
+
+.card-container {
+    background-color: #FFFFC7;
+    color: #473335;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2rem;
+}
+
+h1{
+    font-weight: 600;
+    font-size: 2rem;
+    align-self: center;
+}
+
+label{
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+#passwordInput{
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 1rem 1.25rem;
+    border-radius: 1rem;
+    font-size:1.2rem;
+}
+
+#passwordInput:focus{
+    outline: 2px solid #473335;
+    outline-offset: 2px;
+}
+
+#strength-text{
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.requirement-list{
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.25rem;
+    list-style: none;
+    font-weight: 400;
+    padding-left: 1rem;
+}
